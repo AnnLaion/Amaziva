@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amaziva | Administrador</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark">A</span><span>Amaziva</span></a>
+  <nav><a href="index.html">Ver tienda</a></nav>
+</header>
+
+<main class="admin-shell">
+  <section id="loginPanel" class="panel login-panel">
+    <p class="eyebrow">ACCESO PRIVADO</p>
+    <h1>Panel de administrador</h1>
+    <p class="muted">Acceso exclusivo para la cuenta configurada.</p>
+    <form id="loginForm">
+      <label>Correo<input id="email" type="email" autocomplete="username" required></label>
+      <label>Contraseña<input id="password" type="password" autocomplete="current-password" required></label>
+      <button class="btn primary" type="submit">Iniciar sesión</button>
+      <p id="loginError" class="error"></p>
+    </form>
+  </section>
+
+  <section id="dashboard" class="panel" hidden>
+    <div class="dash-head">
+      <div><p class="eyebrow">ADMINISTRACIÓN</p><h1>Gestionar productos</h1></div>
+      <button id="logout" class="btn ghost">Cerrar sesión</button>
+    </div>
+
+    <form id="productForm" class="product-form">
+      <input type="hidden" id="editId">
+      <label>Nombre del producto<input id="name" required placeholder="Ej. Audífonos inalámbricos"></label>
+      <label>Precio / texto de precio<input id="price" placeholder="Ej. US$49.99"></label>
+      <label>Categoría<input id="category" placeholder="Audífonos, laptops, accesorios..."></label>
+      <label>Imagen del producto (URL)<input id="image" type="url" required placeholder="https://..."></label>
+      <label>Enlace de afiliado de Amazon<input id="amazonUrl" type="url" required placeholder="https://www.amazon.com/..."></label>
+      <label class="wide">Descripción<textarea id="description" rows="3" placeholder="Descripción breve"></textarea></label>
+      <div class="form-actions wide">
+        <button class="btn primary" type="submit">Guardar producto</button>
+        <button class="btn ghost" type="button" id="cancelEdit" hidden>Cancelar edición</button>
+      </div>
+    </form>
+
+    <h2>Productos publicados</h2>
+    <div id="adminList" class="admin-list"></div>
+  </section>
+</main>
+
+<script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amaziva | Tecnología y ofertas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark">A</span><span>Amaziva</span></a>
+  <nav>
+    <a href="#productos">Productos</a>
+    <a href="#como-funciona">Cómo funciona</a>
+    <a href="admin.html" class="admin-link">Administrador</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">TECNOLOGÍA · OFERTAS · AMAZON</p>
+    <h1>Encuentra tecnología que <span>vale la pena.</span></h1>
+    <p>Descubre productos tecnológicos seleccionados y consulta sus detalles directamente en Amazon.</p>
+    <a href="#productos" class="btn primary">Explorar productos</a>
+  </div>
+  <div class="hero-card">
+    <div class="glow"></div>
+    <div class="device">◈</div>
+    <div class="mini-card"><b>Selección inteligente</b><small>Productos recomendados</small></div>
+  </div>
+</section>
+
+<main id="productos" class="container">
+  <div class="section-head">
+    <div><p class="eyebrow">CATÁLOGO</p><h2>Productos destacados</h2></div>
+    <input id="search" class="search" placeholder="Buscar producto..." aria-label="Buscar producto">
+  </div>
+  <div id="productGrid" class="grid"></div>
+  <div id="empty" class="empty" hidden>No hay productos que coincidan con tu búsqueda.</div>
+</main>
+
+<section id="como-funciona" class="how container">
+  <div><span>01</span><h3>Explora</h3><p>Revisa productos tecnológicos publicados en Amaziva.</p></div>
+  <div><span>02</span><h3>Ver detalles</h3><p>Abre una vista previa y consulta la página original.</p></div>
+  <div><span>03</span><h3>Compra en Amazon</h3><p>Si decides comprar, continúa en el sitio oficial mediante el enlace del producto.</p></div>
+</section>
+
+<footer><b>Amaziva</b><span>Catálogo tecnológico de afiliados · Amazon</span></footer>
+
+<script src="app.js"></script>
+</body>
+</html>
